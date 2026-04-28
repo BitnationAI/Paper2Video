@@ -460,7 +460,7 @@ pytest==8.3.4
 python-bidi==0.6.3
 python-dateutil==2.9.0.post0
 python-docx==1.1.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-iso639==2025.1.28
 python-json-logger==3.2.1
 python-Levenshtein==0.26.1
