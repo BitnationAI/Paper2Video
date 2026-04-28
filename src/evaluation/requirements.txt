@@ -396,7 +396,7 @@ plotly==6.0.1
 pluggy==1.5.0
 plumbum==1.9.0
 ply==3.11
-poetry==1.8.5
+poetry==2.3.4
 poetry-core==1.9.1
 poetry-plugin-export==1.8.0
 portalocker==2.10.1
