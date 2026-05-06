@@ -608,7 +608,7 @@ uuid7==0.1.0
 uvicorn==0.32.1
 uvloop==0.21.0
 virtualenv==20.29.1
-vllm==0.6.6.post1
+vllm==0.20.0
 warc3-wet==0.2.5
 warc3-wet-clueweb09==0.2.5
 watchfiles==1.0.4
