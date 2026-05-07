@@ -465,7 +465,7 @@ python-iso639==2025.1.28
 python-json-logger==3.2.1
 python-Levenshtein==0.26.1
 python-magic==0.4.27
-python-multipart==0.0.18
+python-multipart==0.0.27
 python-oxmsg==0.0.1
 python-pptx @ git+https://github.com/Force1ess/python-pptx@dc356685d4d210a10abe1ffab3c21315cdfae63d
 pytorch-fid==0.3.0
