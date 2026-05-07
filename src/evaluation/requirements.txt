@@ -87,7 +87,7 @@ deepsearch-glm==1.0.0
 defusedxml==0.8.0rc2
 Deprecated==1.2.18
 depyf==0.18.0
-diffusers==0.25.1
+diffusers==0.38.0
 dill==0.3.8
 discord.py==2.4.0
 diskcache==5.6.3
