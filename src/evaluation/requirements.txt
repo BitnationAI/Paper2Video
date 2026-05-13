@@ -231,7 +231,7 @@ jupyterlab_widgets==3.0.13
 kaleido==0.2.1
 keyring==24.3.1
 kiwisolver==1.4.8
-langchain==0.3.17
+langchain==0.3.30
 langchain-community==0.3.16
 langchain-core==0.3.33
 langchain-openai==0.3.3
