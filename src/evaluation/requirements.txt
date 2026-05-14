@@ -237,7 +237,7 @@ langchain-core==0.3.33
 langchain-openai==0.3.3
 langchain-text-splitters==0.3.5
 langdetect==1.0.9
-langsmith==0.3.3
+langsmith==0.8.0
 lark==1.2.2
 latex2mathml==3.77.0
 layoutparser==0.3.4
