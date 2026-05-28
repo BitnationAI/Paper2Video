@@ -103,7 +103,7 @@ docutils==0.21.2
 docx2txt==0.8
 duckdb==1.1.3
 duckduckgo_search==6.4.2
-dulwich==0.21.7
+dulwich==1.2.5
 e2b==1.0.6
 e2b-code-interpreter==1.0.4
 easyocr==1.7.2
