@@ -94,7 +94,7 @@ diskcache==5.6.3
 distlib==0.3.9
 distro==1.9.0
 docker==7.1.0
-docling-core==2.43.0
+docling-core==2.74.1
 docling-ibm-models==3.8.1
 docling-parse==4.1.0
 docopt==0.6.2
