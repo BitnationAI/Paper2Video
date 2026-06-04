@@ -542,7 +542,7 @@ sqlglot==25.34.1
 sqlglotrs==0.3.0
 sse-starlette==2.4.1
 stack-data==0.6.3
-starlette==0.41.3
+starlette==1.0.1
 stem==1.8.2
 stripe==11.5.0
 surya-ocr==0.8.3
