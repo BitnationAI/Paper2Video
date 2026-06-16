@@ -2,7 +2,7 @@ accelerate==1.8.1
 agentops==0.3.26
 aiofiles==24.1.0
 aiohappyeyeballs==2.4.4
-aiohttp==3.11.11
+aiohttp==3.14.1
 aiohttp-client-cache==0.11.1
 aiohttp-cors==0.7.0
 aiosignal==1.3.2
