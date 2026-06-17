@@ -633,7 +633,7 @@ xmltodict==0.13.0
 xxhash==3.5.0
 yarl==1.18.3
 yfinance==0.2.52
-yt-dlp==2024.12.23
+yt-dlp==2026.6.9
 zipp==3.21.0
 zlib-state==0.1.9
 zopfli==0.2.3.post1
