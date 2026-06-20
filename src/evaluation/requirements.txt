@@ -593,7 +593,7 @@ typing-inspection==0.4.1
 typing_extensions==4.12.2
 tzdata==2024.2
 uc-micro-py==1.0.3
-ujson==5.10.0
+ujson==5.13.0
 unlzw3==0.2.3
 unstructured==0.16.11
 unstructured-client==0.28.1
