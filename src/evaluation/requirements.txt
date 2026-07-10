@@ -526,7 +526,7 @@ snowballstemmer==2.2.0
 socksio==1.0.0
 sortedcontainers==2.4.0
 soundfile==0.13.1
-soupsieve==2.6
+soupsieve==2.8.4
 speechbrain==1.0.3
 Sphinx==8.1.3
 sphinx-rtd-theme==3.0.2
