@@ -205,7 +205,7 @@ jiter==0.8.2
 jmespath==1.0.1
 joblib==1.4.2
 json5==0.10.0
-json_repair==0.35.0
+json_repair==0.60.1
 jsonlines==3.1.0
 jsonpatch==1.33
 jsonpath-python==1.0.6
